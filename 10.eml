@@ -1,0 +1,101 @@
+Delivered-To: nablydatel8@gmail.com
+Received: by 2002:a05:6359:18c:10b0:2c7:3fe7:95de with SMTP id xz12-n1csp4001699rwb;
+        Sun, 6 Dec 2026 07:46:37 -0800 (PST)
+X-Received: by 2002:a05:600c:3b0e:b0:4bb:d92a:6db6 with SMTP id 5b1f17b1804b1-4bbeb8bd475mr152171895e9.8.1796571996934;
+        Sun, 06 Dec 2026 07:46:36 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1796571996; cv=none;
+        d=google.com; s=arc-20260327;
+        b=S5OxxlKnXKk/Lo0d4wNgMI+MnG1K2P4nGI0rKZuoxqMJ8Hv+D38fxOY98TnxDXP4Qy
+         QRDPJq2/7vxWspdCGeXbbvBhY1VqboX8Dp1/AVBHJf6i082jt3Zym3rsJk9TTn6ew0Q0
+         Dy+A0FfOZIXBqCaOhLaFZOnVyLtOPjiLrA8g166qkXKPibyvk1YkXyQw9BHzGQxE7Fm2
+         cThxmzN8sbkGD6hkQDXNEiEUzxa/+8t+7D09NAeCXD2igaZD3JkYhczDKubwn3YsnLzP
+         EX75fLhsKCJEVCi9xzKInW/AL/Lw3uE88RvQ1spWkOo4a6mBSxpiOGuFZdAH8bXe+GdP
+         feAw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=content-transfer-encoding:mime-version:to:from:message-id:subject
+         :date:dkim-signature;
+        bh=9IXkPM2KpVJJlyU9YFVug4aFuO+DTDztv0JV1R9jXks=;
+        fh=m38Cd57v1vlyanthnHSEQyUG2P/aPQGTN4BH6hlLoOQ=;
+        b=fQXvghkaJMQnMI9DceWAMTG9sAoIqJAYqq1eI9eYF02gty4dMZJd8xUri8FN6SdvJV
+         PkG9qvkXnnvIFjqe2AoQtFE1E9JnzcqigcAttRgXkHeTFj0CeYeNFryv3G2BsG0xvT6W
+         0zMc55aoqir752iNjcm7aWqu6dnC0y3cEKBxlQXcqrc21Yfflq3ts++TcpwF6OQzwVDP
+         +qNApn1/IRrjAhGv0wuCwR1TVRk4BgfIpR5ZGBh+DI5iw/JS3P/FVeq4YIlLMWS94wmm
+         Hzlob+AKF6xBZR0V7+cIJG5IvcaX7YXY8H+MmqcqwDsGFZ+16Bes3EH1VGYb7ILqgnm0
+         XVfA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20260707 header.b=QeYEnATP;
+       spf=pass (google.com: domain of dmitrimakarov1305@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=dmitrimakarov1305@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <dmitrimakarov1305@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id ffacd0b85a97d-4d195e4cc6bsor1422509f8f.0.2026.12.06.07.46.36
+        for <nablydatel8@gmail.com>
+        (Google Transport Security);
+        Sun, 06 Dec 2026 07:46:36 -0800 (PST)
+Received-SPF: pass (google.com: domain of dmitrimakarov1305@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20260707 header.b=QeYEnATP;
+       spf=pass (google.com: domain of dmitrimakarov1305@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=dmitrimakarov1305@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20260707; t=1796571996; x=1797176796; dara=google.com;
+        h=content-transfer-encoding:content-type:mime-version:to:from
+         :message-id:subject:date:from:to:cc:subject:date:message-id:reply-to
+         :content-type;
+        bh=9IXkPM2KpVJJlyU9YFVug4aFuO+DTDztv0JV1R9jXks=;
+        b=QeYEnATPbuWeFghZCsrflJKO3HkZh3MexybPtm71HfJgFKFP6+E++SL6NQ+c5c3w5f
+         I8HfgUO4PNNTmNRCwTIlkYX9sn84FqPgQ1tKcuOxLOzWyJB6ZODlll4dmmeLtwfTJycE
+         ZlIqFxqk75gsoT6z6L192P59ut9jEC76zo0UE+D1IqB3y0pKetGt/y8WHeB6Mztv9imv
+         hCvjjyJQilhzkGl75F4d9H5Ainh+lG9Xc/2wuih/iZfK8SkOOyidPXbkIvAyruWfbEsc
+         RrT8Frtpzny9uT67DQubFTYXsqB9lQRdhDVv2HtbAk4xEvPgBaHDs8NwiRwFf5pMWAo4
+         nkTw==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1796571996; x=1797176796;
+        h=content-transfer-encoding:content-type:mime-version:to:from
+         :message-id:subject:date:x-gm-gg:x-gm-message-state:from:to:cc
+         :subject:date:message-id:reply-to:content-type;
+        bh=9IXkPM2KpVJJlyU9YFVug4aFuO+DTDztv0JV1R9jXks=;
+        b=t7sV5AJppjAmQEhHWCbPUTOfAWzpqOkZkbDjJXE5NEBrD+AacHPsGaLPW5eaQk5I//
+         hOnbz3sD3LYx4qiNvDAyngz9+mu0fO/8hX2C9kJk59VDE5qnEjpWAwpyQrEKh+MLJZk+
+         E03Sg8wr/TKJkYtyqCDte/YEUQcz+zxJBLN6jKqeOxWWX9lVnZRCROjs5y5nAGpVe1dm
+         QCnHtUWMqyTr4rA/dSYdMgYrXUh+lZwbXBznbgBVOHZNs9MbhUcihKrZKC4XkLttyDJl
+         mXkTJVSzv1tXQFuLGnK7xXsjYRYs4nc+F1F3/IY8zjJ9DvLduvUkc9tBWsPKR7ItQRsA
+         s2MQ==
+X-Gm-Message-State: AB4q+uHxizOKxNCMW6YoNUSyF/98xxvD4YidaZncyFkVU35AL7xgbB3e
+	lYtFUfV3K9vREuY9RpCyJu/euGLv+5h5/yrbY1rJTh3U77ox4NQ+ugFcRVItjzc+
+X-Gm-Gg: AZFdTZfNy2/vcbJDr+hTbN3KBR4G00GTRqdNrZ8AI/TbuM4dNhoGVs+sQQPNUTVreso
+	JL+gbSaF+3a89oWkEOWrP5F+Z7cOZPEi5daNMuAM91nI3MUzIRwBPD8pMhoGZCTjkP1wieZoB34
+	J6m1wbhOV6j/B/aByJOC1rjCZdGb7hSFAe3RVB04UR/GmXV3om74BJT22RAT6HZ0U16Owh1bNDc
+	fsJNJyxRjVlncenjxhfnBqjZx7ZD6XfWXvOXyZa/ikoNR0F9lNJO8HI2NZn5eoOJWRi45AZKZF/
+	ltrGJoLiMMZtbftsmCOzLJDGNJrcc3COPzhL3XGEh2LE5orR6mnTYI5kN35e3Rd5k0+fxXUCQxR
+	Nd9k4K8sw1DMdiP07NPjQ0snW6eVUA8eaQxoWlJ5DASHlmQEZMAuoL1waGFysYbBg2B3QnXpvZO
+	wk3+kbc8MA1q4K8qSw67rqfACXg+UwTgO4ZZs5njzMmwMUV9YGtxF5ie5UgBF5NMMehdTrN9MBs
+	I1lN0RMSItew4APvYtBZ39+ZtxWLuNHCBg/Talc8iG3Ldogs+OV2/8oyHAnAfeBWVrITAxfevmh
+	Fm/OXOw96M20APpEz8jXgwF9rhTVvUX3sLhVWr/k8y5kwUp9pen07IMPwhvovA==
+X-Received: by 2002:a05:6000:1ac5:b0:4d1:2eca:5b1a with SMTP id ffacd0b85a97d-4d1ea3be8b9mr16136260f8f.38.1796571996303;
+        Sun, 06 Dec 2026 07:46:36 -0800 (PST)
+Return-Path: <dmitrimakarov1305@gmail.com>
+Received: from [10.56.248.198] ([83.137.6.172])
+        by smtp.gmail.com with ESMTPSA id ffacd0b85a97d-4d17435dbccsm18740933f8f.47.2026.12.06.07.46.34
+        for <nablydatel8@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Sun, 06 Dec 2026 07:46:35 -0800 (PST)
+Date: Sun, 06 Dec 2026 16:46:32 +0100
+Subject: 10
+X-Priority: 3
+Message-ID: <-9npkjp-88hkkc-sqaxush6uy5r-8yqarvcidpib5wkq184n4yj99rxhmr3zw63w-8ei4y8-ei0ru-yjfzk9l6e6jjy8lfcc-evyiwe-399u6m-nh6trb-77lummcdni5s341j54-ibqo94t1ui0fhlz9mw.1796571992971@email.android.com>
+From: =?UTF-8?B?0JTQvNC40YLRgNC40Lkg0JzQsNC60LDRgNC+0LI=?=
+ <dmitrimakarov1305@gmail.com>
+To: Nablydatel <nablydatel8@gmail.com>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGRpdiBkaXI9ImF1dG8iPjxkaXY+U0RQQVAtUFEtVjQgY2QzNjU2MGQgQmxvY2sgMDAwMDQwOTYg
+RlJFRSBGT1IgQUxMIHwgU2Vuc29yIDg4NTAgMC8wLzAgNC4yNjcybSAwLjAwMDAgfCBMT0cgb3du
+ZXJzJiM2MTtudWxsIG9ubHlfYXBwZW5kIFstMTswOyYjNDM7MV0gUkVDLTAwMTAtQ09SUjEgTWVy
+a2xlIDEzOGY2OGU8L2Rpdj48L2Rpdj4=
+
