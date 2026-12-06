@@ -1,0 +1,28 @@
+{
+  "entry_id": "REC-0003",
+  "timestamp_utc": "2026-12-06T04:58:00Z",
+  "parent_id": "REC-0002",
+  "prev_hash": "sha256:3c9a7e1f4b2d8c6a5e0f1b3d7a9c2e4f6b8d0a2c4e6f8a0b2c4d6e8f0a1b2c3d",
+  "coupled_model": {
+    "frequency_hz": 50000,
+    "node2_geometry": "copper_ring_slotted_1mm",
+    "node3_tuning": "resonant_C3_matched",
+    "gaps_mm": { "d12": 10.0, "d23": 5.0 },
+    "load_ohm": 10.0
+  },
+  "measurements": {
+    "p_in_w": 12.65,
+    "p_out_node3_w": 3.78,
+    "p_heat_node2_w": 3.45,
+    "eta_1_to_3": 0.299,
+    "eta_heat_node2": 0.273,
+    "temp_rise_c": 16.0,
+    "node1_current_shift_pct": -8.9
+  },
+  "hypothesis_verdict": {
+    "status": "kept_for_next_step",
+    "reason": "Резонансная настройка Узла 3 и уменьшение зазора d23 до 5 мм подняли долю мощности в третьей ячейке до 29.9% и снизили долю нагрева в промежуточном кольце до 27.3%, но обратная нагрузка на Узел 1 выросла до -8.9%.",
+    "next_step": "В REC-0004 проверить настройку в резонанс самого Узла 1 (компенсация C1) и зафиксировать поведение после длительного прогрева без изменения геометрии."
+  },
+  "hash": "sha256:7d1e5b3a9c4f2e8d6a0b1c3e5f7a9d2b4c6e8f0a1b3d5e7f9a0c2e4b6d8f1a3c"
+}
